@@ -1,0 +1,6 @@
+<!-- IL2CPP strips code it does not see used; keep the WebSocket client of live tracking (Capture/Scripts/LiveTrackClient.cs). -->
+<linker>
+  <assembly fullname="System">
+    <namespace fullname="System.Net.WebSockets" preserve="all"/>
+  </assembly>
+</linker>

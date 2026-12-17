@@ -1,0 +1,67 @@
+# Claude / agent files (local only)
+CLAUDE.md
+CLAUDE.local.md
+memory.md
+MEMORY.md
+AGENTS.md
+.claude/
+.codex/
+.agents/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Data, weights and outputs of the README's commands
+/weights/
+/out/
+/walks/
+/runs/
+/questions.json
+/Replica/
+/arkit_raw/
+/locate-3d/
+
+# Model weights (download, never commit)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.engine
+
+# Unity (Quest client): only source folders belong in Git.
+# This excludes Library, Temp, builds, logs, local settings, .utmp,
+# generated IDE files, and other files Unity creates at the project root.
+/unity/*
+!/unity/Assets/
+!/unity/Packages/
+!/unity/ProjectSettings/
+# Keep every Assets .meta file and the settings inside Assets, including
+# CompositionLayers/UserSettings and XR/UserSimulationSettings.
+# Packages/MixedReality/*.tgz are required local MRTK dependencies.
+.vs/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.unitypackage
+*.apk
+*.aab
+*.keystore
+*.jks
+*.log
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

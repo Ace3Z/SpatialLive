@@ -1,0 +1,127 @@
+THIRD-PARTY NOTICES
+===================
+
+SpatialLive's own code is under the MIT License (LICENSE). The parts below belong to others. Their licence texts are in
+licenses/, copied unchanged from each project's repository; UniVLG's sits next to its code, in qwen3d_turbo/LICENSE.
+
+1. Code contained in this repository
+------------------------------------
+
+UniVLG (https://github.com/facebookresearch/univlg), Copyright (c) Meta Platforms, Inc. and affiliates.
+  Creative Commons Attribution-NonCommercial 4.0 International (qwen3d_turbo/LICENSE). No commercial use.
+  Most of qwen3d_turbo/qwen3d/, qwen3d_turbo/train.py and qwen3d_turbo/scripts/ comes from UniVLG through Qwen-3D, with
+  changes by the Qwen-3D authors and by us.
+
+Qwen-3D (https://github.com/ll220/qwen3d)
+  The Qwen-3D repository publishes no licence. The Qwen-3D code in qwen3d_turbo/ (everything there that is not from
+  UniVLG or from the projects below, and not ours) belongs to its authors. We cannot grant rights to it; ask its authors
+  before reusing it.
+
+Mask2Former (https://github.com/facebookresearch/Mask2Former), Copyright (c) 2022 Meta, Inc., MIT (licenses/Mask2Former.txt):
+  qwen3d_turbo/qwen3d/config.py, qwen3d_turbo/train.py and the files marked "Modified by Bowen Cheng" in
+  qwen3d_turbo/qwen3d/. Mask2Former took some of those files from two other projects:
+  - DETR (https://github.com/facebookresearch/detr), Copyright 2020 - present, Facebook, Inc., Apache-2.0
+    (licenses/DETR.txt): modeling/criterion.py, modeling/matcher.py, modeling/meta_arch/self_cross_attention_layers.py,
+    modeling/transformer_decoder/position_encoding.py, modeling/transformer_decoder/simple_mask_decoder.py,
+    data_video/dataset_mapper_coco.py and utils/misc.py in qwen3d_turbo/qwen3d/
+  - IFC (https://github.com/sukjunhwang/IFC), Apache-2.0 (licenses/IFC.txt): data_video/__init__.py,
+    data_video/build.py and data_video/datasets/__init__.py in qwen3d_turbo/qwen3d/
+
+detectron2 (https://github.com/facebookresearch/detectron2), Copyright (c) Facebook, Inc. and its affiliates, Apache-2.0
+(licenses/detectron2.txt): utils/detectron2_visualizer.py, utils/memory.py and data_video/coco_evaluation.py in
+  qwen3d_turbo/qwen3d/
+
+Hugging Face Transformers (https://github.com/huggingface/transformers), Copyright 2025 The Qwen Team and The
+HuggingFace Inc. team, Apache-2.0 (licenses/transformers.txt): qwen3d_turbo/qwen3d/modeling_qwen2_5_vl_modified.py and
+  config_qwen2_5_vl_modified.py, modified by the Qwen-3D authors.
+
+MDETR (https://github.com/ashkamath/mdetr), Copyright (c) Aishwarya Kamath & Nicolas Carion, Apache-2.0
+(licenses/MDETR.txt): qwen3d_turbo/qwen3d/data_video/datasets/ref_coco_utils.py
+
+COCO API (https://github.com/cocodataset/cocoapi), Copyright (c) 2014, Piotr Dollar and Tsung-Yi Lin, Simplified BSD
+(licenses/pycocotools.txt): qwen3d_turbo/qwen3d/data_video/coco.py and cocoeval.py
+
+ScanNet (https://github.com/ScanNet/ScanNet), Copyright 2017 Angela Dai, Angel X. Chang, Manolis Savva, Maciej Halber,
+Thomas Funkhouser, Matthias Niessner, MIT (licenses/ScanNet.txt): qwen3d_turbo/qwen3d/data_video/segmentation_benchmark/
+
+PyTorch (https://github.com/pytorch/pytorch), BSD-style (licenses/PyTorch.txt): the function tensorboard_trace_handler
+  in qwen3d_turbo/qwen3d/utils/decoupled_utils.py
+
+dynamic_blender_datagen (https://github.com/alexanderswerdlow/dynamic_blender_datagen): the rest of
+  qwen3d_turbo/qwen3d/utils/decoupled_utils.py. Its repository publishes no licence.
+
+Pointcept (https://github.com/Pointcept/Pointcept), Copyright (c) 2023 Pointcept, MIT (licenses/Pointcept.txt):
+  qwen3d_turbo/libs/pointops2/
+
+Mixed Reality Toolkit 3 (https://github.com/MixedRealityToolkit), Copyright (c) 2025, Mixed Reality Toolkit Contributors,
+BSD 3-Clause (licenses/MRTK3.txt): unity/Packages/MixedReality/*.tgz; each package also contains its licence (LICENSE.md).
+
+Unity TextMesh Pro resources, Copyright (c) Unity Technologies, Unity Companion License
+(https://unity.com/legal/licenses/unity-companion-license): unity/Assets/TextMesh Pro/. It contains the Liberation Sans
+font (SIL Open Font License 1.1, "LiberationSans - OFL.txt") and EmojiOne sprites ("EmojiOne Attribution.txt").
+
+Inter font (https://github.com/rsms/inter), Copyright (c) 2016 The Inter Project Authors, SIL Open Font License 1.1:
+  unity/Assets/Capture/Fonts/, unity/Assets/Resources/Capture/Fonts/ (text: unity/Assets/Capture/Fonts/Inter-LICENSE.txt)
+
+Outfit font (https://github.com/Outfitio/Outfit-Fonts), Copyright 2021 The Outfit Project Authors, SIL Open Font License
+  1.1: unity/Assets/Capture/Fonts/, unity/Assets/Resources/Capture/Fonts/ (text: unity/Assets/Capture/Fonts/Outfit-LICENSE.txt)
+
+2. Models and packages that are downloaded, not contained here
+--------------------------------------------------------------
+
+SAM 3 (https://github.com/facebookresearch/sam3), weights facebook/sam3 on Hugging Face (gated): SAM License
+  (https://github.com/facebookresearch/sam3/blob/main/LICENSE). Its use must be acknowledged in publications; military
+  and other uses are prohibited by the licence.
+EdgeTAM (https://github.com/facebookresearch/EdgeTAM), weights yonigozlan/EdgeTAM-hf on Hugging Face, run through
+  Hugging Face Transformers: Apache-2.0.
+YOLOE (https://github.com/THU-MIG/yoloe) through Ultralytics (https://github.com/ultralytics/ultralytics, pinned in
+  requirements.txt), weights yoloe-26x-seg-pf.pt downloaded by it: AGPL-3.0. Used only by server/segment.py to name the
+  objects a point, box or area picks; the server runs without it (YOLOE_NAMES=0). Serving it over a network brings the
+  AGPL's source-sharing terms with it.
+Qwen-3D weights (https://huggingface.co/katefgroup/Qwen-3D): CC BY-NC 4.0.
+Qwen2.5-VL-3B-Instruct (https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct): Qwen Research License, non-commercial
+  (https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/main/LICENSE).
+Colour-name table (w2c.txt) used by server/segment.py: J. van de Weijer, C. Schmid, J. Verbeek, D. Larlus, "Learning Color
+  Names for Real-World Applications", IEEE Transactions on Image Processing, 2009. Its readme states no licence.
+Piper text to speech (piper-tts) and its en_US-lessac-medium voice, optionally run by qwen3d_turbo/tools/live_ask.py
+  as a separate process: installed and downloaded by the user; each has its own licence.
+The Python packages in requirements.txt and qwen3d_turbo/requirements.txt have their own licences.
+
+3. Data and images
+------------------
+
+ScanNet++ (https://scannetpp.mlsg.cit.tum.de/scannetpp/; C. Yeshwanth, Y.-C. Liu, M. Niessner, A. Dai, "ScanNet++: A
+  High-Fidelity Dataset of 3D Indoor Scenes", ICCV 2023): the ScanNet++ scenes in assets/teaser/, on the poster in
+  assets/poster/ and in the video in assets/video/ are frames from it. ScanNet++ is used under its Terms of Use, for non-commercial research and education
+  only. No ScanNet++ data is included in this repository; it must be requested from its authors.
+Headset photo on the poster: Assembleia Legislativa do Paraná (https://www.flickr.com/photos/legislativopr/54309252478),
+  via Wikimedia Commons, "Man wearing Oculus Meta Quest 3 (cropped).jpg". Public domain in the United States; it may not
+  be in other countries. Mirrored and cut out by us.
+ETH Zürich logo (assets/logos/eth-logo-*.svg, also on the video's title card): belongs to ETH Zürich and shows the authors' affiliation.
+CVG logo (assets/logos/cvg-logo.svg, from cvg.ethz.ch; the video's title card shows it with the lab's name): belongs to the Computer Vision and Geometry Lab of ETH Zürich and
+  shows the authors' affiliation.
+The other images and videos in assets/ were made or recorded by the authors.
+Server evaluation data (evaluation/, server/export.py): SUN RGB-D, COCO, PACO-LVIS and OVAD are downloaded, not contained
+  here; each has its own terms.
+
+4. Licence texts
+----------------
+
+UniVLG (CC BY-NC 4.0)                                     qwen3d_turbo/LICENSE
+Mask2Former (MIT)                                         licenses/Mask2Former.txt
+DETR (Apache-2.0)                                         licenses/DETR.txt
+IFC (Apache-2.0)                                          licenses/IFC.txt
+detectron2 (Apache-2.0)                                   licenses/detectron2.txt
+Hugging Face Transformers (Apache-2.0)                    licenses/transformers.txt
+MDETR (Apache-2.0)                                        licenses/MDETR.txt
+COCO API (Simplified BSD)                                 licenses/pycocotools.txt
+ScanNet (MIT)                                             licenses/ScanNet.txt
+PyTorch (BSD-style)                                       licenses/PyTorch.txt
+Pointcept (MIT)                                           licenses/Pointcept.txt
+Mixed Reality Toolkit 3 (BSD 3-Clause)                    licenses/MRTK3.txt
+Inter (OFL 1.1)                                           unity/Assets/Capture/Fonts/Inter-LICENSE.txt
+Outfit (OFL 1.1)                                          unity/Assets/Capture/Fonts/Outfit-LICENSE.txt
+Liberation Sans (OFL 1.1)                                 unity/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+
+No licence was found for: the Qwen-3D code, dynamic_blender_datagen (qwen3d_turbo/qwen3d/utils/decoupled_utils.py), and
+the colour-name table of van de Weijer et al.
